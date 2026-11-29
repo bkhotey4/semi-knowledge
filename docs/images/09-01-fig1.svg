@@ -1,0 +1,70 @@
+<svg viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="0" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#000000"/>
+    </marker>
+  </defs>
+  <rect width="800" height="450" fill="#ffffff"/>
+  
+  <!-- EFEM Wall and Load Port Base -->
+  <rect x="500" y="50" width="20" height="120" fill="#888888"/>
+  <rect x="500" y="280" width="20" height="120" fill="#888888"/>
+  <rect x="50" y="380" width="500" height="20" fill="#cccccc"/>
+  <text x="530" y="80" font-family="sans-serif" font-size="18" font-weight="bold">設備前端模組 (EFEM)</text>
+  <text x="530" y="105" font-family="sans-serif" font-size="14" fill="#666666">大氣環境 / 潔淨層流</text>
+
+  <!-- FOUP Shell -->
+  <path d="M 100 80 L 450 80 L 450 350 L 100 350 Z" fill="#f5f5f5" stroke="#333333" stroke-width="2"/>
+  <text x="110" y="70" font-family="sans-serif" font-size="16" font-weight="bold">FOUP 本體 (微環境)</text>
+  
+  <!-- Wafer Cassette / Wafers -->
+  <line x1="120" y1="110" x2="430" y2="110" stroke="#0055aa" stroke-width="2"/>
+  <line x1="120" y1="130" x2="430" y2="130" stroke="#0055aa" stroke-width="2"/>
+  <line x1="120" y1="150" x2="430" y2="150" stroke="#0055aa" stroke-width="2"/>
+  <line x1="120" y1="170" x2="430" y2="170" stroke="#0055aa" stroke-width="2"/>
+  <line x1="120" y1="190" x2="430" y2="190" stroke="#0055aa" stroke-width="2"/>
+  <line x1="120" y1="210" x2="430" y2="210" stroke="#0055aa" stroke-width="2"/>
+  <line x1="120" y1="230" x2="430" y2="230" stroke="#0055aa" stroke-width="2"/>
+  <line x1="120" y1="250" x2="430" y2="250" stroke="#0055aa" stroke-width="2"/>
+  <line x1="120" y1="270" x2="430" y2="270" stroke="#0055aa" stroke-width="2"/>
+  <line x1="120" y1="290" x2="430" y2="290" stroke="#0055aa" stroke-width="2"/>
+  <text x="120" y="330" font-family="sans-serif" font-size="14">晶圓堆疊 (典型值 25 片)</text>
+
+  <!-- Kinematic Coupling -->
+  <polygon points="150,380 160,365 170,380" fill="#ff0000"/>
+  <polygon points="400,380 410,365 420,380" fill="#ff0000"/>
+  <path d="M 140 350 L 150 365 L 170 365 L 180 350" fill="none" stroke="#333333" stroke-width="1"/>
+  <path d="M 390 350 L 400 365 L 420 365 L 430 350" fill="none" stroke="#333333" stroke-width="1"/>
+  <text x="180" y="415" font-family="sans-serif" font-size="14">定位銷 (Kinematic Pins)</text>
+  <line x1="240" y1="400" x2="165" y2="375" stroke="#000000" stroke-width="1" marker-end="url(#arrowhead)"/>
+
+  <!-- Door and Opener Interface -->
+  <rect x="450" y="90" width="15" height="250" fill="#dddddd" stroke="#333333"/>
+  <text x="360" y="105" font-family="sans-serif" font-size="14">FOUP 門片</text>
+  
+  <rect x="475" y="90" width="15" height="250" fill="#aaaaaa" stroke="#333333"/>
+  <text x="510" y="220" font-family="sans-serif" font-size="14">開門機構 (Opener)</text>
+
+  <!-- Seals -->
+  <rect x="465" y="80" width="10" height="10" fill="#ff0000"/>
+  <rect x="465" y="340" width="10" height="10" fill="#ff0000"/>
+  <text x="510" y="360" font-family="sans-serif" font-size="14" fill="#ff0000">動態密封介面 (Gasket)</text>
+  <line x1="510" y1="350" x2="475" y2="345" stroke="#ff0000" stroke-width="1" marker-end="url(#arrowhead)"/>
+
+  <!-- Latch Key / Vacuum Suction -->
+  <circle cx="482" cy="150" r="4" fill="#333333"/>
+  <circle cx="482" cy="280" r="4" fill="#333333"/>
+  <text x="510" y="155" font-family="sans-serif" font-size="14">鍵孔與吸盤對接</text>
+
+  <!-- Purge Ports -->
+  <circle cx="280" cy="350" r="6" fill="#888888"/>
+  <text x="250" y="430" font-family="sans-serif" font-size="14">充氮淨化埠 (Purge Port)</text>
+  <line x1="280" y1="415" x2="280" y2="365" stroke="#000000" stroke-width="1" marker-end="url(#arrowhead)"/>
+
+  <!-- Movement Indicator -->
+  <line x1="482" y1="350" x2="482" y2="400" stroke="#333333" stroke-width="2" stroke-dasharray="4" marker-end="url(#arrowhead)"/>
+  <text x="490" y="420" font-family="sans-serif" font-size="14">門片開啟下沉路徑</text>
+  
+  <!-- Load Port Label -->
+  <text x="60" y="415" font-family="sans-serif" font-size="16" font-weight="bold">裝載埠基座 (Load Port)</text>
+</svg>

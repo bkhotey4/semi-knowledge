@@ -1,0 +1,62 @@
+<svg viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#D0021B"/>
+    </marker>
+  </defs>
+  
+  <!-- 背景 -->
+  <rect width="800" height="450" fill="#ffffff"/>
+
+  <!-- 天花板與軌道結構 -->
+  <rect x="50" y="20" width="700" height="10" fill="#CCCCCC"/>
+  <rect x="50" y="30" width="700" height="15" fill="#333333"/>
+  <text x="60" y="20" font-family="sans-serif" font-size="16" fill="#333333">天花板支架</text>
+  <text x="700" y="55" font-family="sans-serif" font-size="16" fill="#333333" text-anchor="end">軌道 (Track)</text>
+
+  <!-- 通訊感測器 -->
+  <rect x="450" y="30" width="40" height="5" fill="#4A90E2"/>
+  <text x="495" y="35" font-family="sans-serif" font-size="14" fill="#4A90E2">通訊感測器</text>
+
+  <!-- 側軌暫存架 (Side Buffer / STB) -->
+  <line x1="600" y1="45" x2="600" y2="150" stroke="#333333" stroke-width="2"/>
+  <line x1="720" y1="45" x2="720" y2="150" stroke="#333333" stroke-width="2"/>
+  <rect x="580" y="150" width="160" height="10" fill="#CCCCCC"/>
+  <text x="580" y="180" font-family="sans-serif" font-size="16" fill="#333333">側軌暫存架 (STB)</text>
+
+  <!-- 下方製程設備與 Load Port -->
+  <rect x="100" y="380" width="400" height="50" fill="#E0E0E0" stroke="#333333" stroke-width="2"/>
+  <rect x="200" y="370" width="150" height="10" fill="#333333"/>
+  <text x="200" y="410" font-family="sans-serif" font-size="16" fill="#333333">製程設備 (Process Tool)</text>
+  <text x="200" y="360" font-family="sans-serif" font-size="16" fill="#333333">裝載埠 (Load Port)</text>
+
+  <!-- OHT 天車本體 -->
+  <rect x="225" y="45" width="120" height="70" rx="5" fill="#4A90E2" stroke="#333333" stroke-width="2"/>
+  <text x="235" y="85" font-family="sans-serif" font-size="16" fill="#ffffff">OHT 車體</text>
+
+  <!-- 伸縮吊具 (Gripper) 與皮帶 -->
+  <line x1="250" y1="115" x2="250" y2="240" stroke="#333333" stroke-width="2" stroke-dasharray="4"/>
+  <line x1="320" y1="115" x2="320" y2="240" stroke="#333333" stroke-width="2" stroke-dasharray="4"/>
+  <rect x="240" y="240" width="90" height="15" fill="#333333"/>
+  <text x="340" y="253" font-family="sans-serif" font-size="14" fill="#333333">伸縮吊具 (Gripper)</text>
+
+  <!-- 晶圓載具 (FOUP) -->
+  <path d="M 245 255 L 325 255 L 325 320 L 245 320 Z" fill="#F5A623" stroke="#333333" stroke-width="2"/>
+  <rect x="260" y="255" width="50" height="5" fill="#333333"/> <!-- FOUP Top Flange -->
+  <line x1="255" y1="265" x2="315" y2="265" stroke="#ffffff" stroke-width="1"/>
+  <line x1="255" y1="275" x2="315" y2="275" stroke="#ffffff" stroke-width="1"/>
+  <line x1="255" y1="285" x2="315" y2="285" stroke="#ffffff" stroke-width="1"/>
+  <text x="340" y="300" font-family="sans-serif" font-size="16" fill="#F5A623" font-weight="bold">FOUP</text>
+
+  <!-- 作動路徑箭頭 -->
+  <!-- 水平移動 -->
+  <line x1="360" y1="80" x2="500" y2="80" stroke="#D0021B" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="400" y="70" font-family="sans-serif" font-size="14" fill="#D0021B">水平行駛</text>
+  
+  <!-- 垂直升降 -->
+  <line x1="210" y1="150" x2="210" y2="330" stroke="#D0021B" stroke-width="3" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+  <text x="120" y="240" font-family="sans-serif" font-size="14" fill="#D0021B">垂直升降行程</text>
+
+  <!-- 典型值標註 -->
+  <text x="50" y="440" font-family="sans-serif" font-size="12" fill="#666666">圖 43.1：天車運送系統 (OHT) 與自動化物流架構示意圖</text>
+</svg>
