@@ -1,0 +1,57 @@
+[
+ {
+  "q": "下列關於 HSMS (SEMI E37) 高速訊息子系統連線機制的敘述，何者正確？",
+  "options": [
+   "TCP 連線建立完成（CONNECTED 狀態）後，雙方即可開始傳遞 SECS-II 資料訊息",
+   "當 TCP 連線建立後，若在 T7 逾時時間內未成功完成 Select 程序，TCP 連線將被主動斷開",
+   "HSMS 訊息標頭中的 S-Type 若為 0x01，代表該訊息為承載 SECS-II 酬載的 Data Message",
+   "HSMS 為維護傳輸品質，限制單一封包最大長度不得超過 254 位元組"
+  ],
+  "answer": 1,
+  "explain": "HSMS 連線建立（CONNECTED）後必須執行 Select 程序，若超過 T7（未選擇逾時）未進入 SELECTED 狀態，TCP 連線會被切斷；且只有在 SELECTED 狀態下才允許傳輸 SECS-II Data Message (S-Type=0x00)。"
+ },
+ {
+  "q": "在 SECS-II (SEMI E5) 協定規範中，關於訊息交手與 W-Bit（Wait Bit）控制邏輯的敘述，何者正確？",
+  "options": [
+   "當 Primary 訊息（奇數 Function）的 W-Bit 設為 0 時，接收端若發送 Secondary 訊息屬違規行為",
+   "偶數 Function 的 Secondary 訊息中，W-Bit 必須設為 1 以確認 Primary 訊息已收到",
+   "Function 0（如 S1F0）為特定 Stream 專屬的成功回應訊息",
+   "當 Primary 訊息的 W-Bit 設為 1 時，表示發送端宣告此訊息為單向通知，接收端不得回覆"
+  ],
+  "answer": 0,
+  "explain": "Primary 訊息的 W=0 代表該訊息為單向通知，接收端禁止回覆 Secondary 訊息；且所有 Secondary 訊息（偶數 Function）的 W-Bit 都必須固定設為 0。"
+ },
+ {
+  "q": "在 300 mm 全自動化晶圓廠 (GEM300) 架構中，關於 Control Job (SEMI E94) 與 Process Job (SEMI E40) 的職責與運作機制，下列何者正確？",
+  "options": [
+   "Process Job 為頂層容器物件，負責統籌管理 FOUP 載具釋放條件與 Control Job 的執行順序",
+   "Control Job 負責指定特定 FOUP 卡槽晶圓與特定製程配方（Recipe）的綁定關係",
+   "在晶圓尚未抽出 FOUP 之前，EAP 可透過建立 CJ 與 PJ 將作業計畫注入機台以利內部排程最佳化",
+   "SEMI E40 規範了 Load Port 的實體互鎖與 Carrier ID/Slot Map 的光學讀取驗證流程"
+  ],
+  "answer": 2,
+  "explain": "SEMI E94 Control Job 是頂層容器，SEMI E40 Process Job 負責綁定基板與配方。透過 CJ/PJ 架構，EAP 能在晶圓尚未取出 FOUP 前就將生產計畫注入機台，使機台得以規劃最佳路徑與排程。"
+ },
+ {
+  "q": "依據 GEM (SEMI E30) 控制狀態模型 (Control State Model)，當機台處於 Online/Local 狀態時，機台與主機 (Host/EAP) 的互動關係為何？",
+  "options": [
+   "主機擁有最高控制權，可隨時發送遠端指令控制機台啟動製程",
+   "機台處於離線狀態，通訊功能完全關閉且無法回應主機的查詢訊息",
+   "主機可修改與覆蓋機台配方，但機台的所有警報訊息將被強制屏蔽",
+   "現場操作員擁有最高控制權，主機僅能讀取設備資料而無法下達改變物理狀態的遠端指令"
+  ],
+  "answer": 3,
+  "explain": "在 Online/Local 狀態下，現場操作員擁有最高權限，主機（Host/EAP）僅能讀取設備狀態與變數數據（如 SV、EC），無法下達如 START、STOP 等改變物理狀態的遠端指令。"
+ },
+ {
+  "q": "設備自動化程式 (EAP) 執行配方防呆驗證與異常互鎖 (Interlock) 時，下列處置方式何者符合自動化規範？",
+  "options": [
+   "當機台掃描上報的 Slot Map 與 MES 記錄不符（如 Cross-slot）時，EAP 應忽略差異並強制啟動機台",
+   "當偵測到機台本地端出現未經 MES 授權的配方變更時，EAP 應鎖定機台並發送 S7F3 重新下載標準配方覆蓋",
+   "當 HSMS 網路發生短暫斷線時，EAP 應立即要求實體報廢機台內正在加工的全部晶圓",
+   "當機台外掛運算伺服器連線中斷時，EAP 應改透過 SECS-I 序列埠傳送高頻光學演算法模型修正檔"
+  ],
+  "answer": 1,
+  "explain": "當 EAP 接收到機台發出的本地配方變更事件且未獲 MES 授權時，會觸發 Recipe Change Interlock 鎖定機台，並透過 S7F3 將 MES 的標準配方重新下載覆蓋以確保生產一致性。"
+ }
+]

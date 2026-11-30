@@ -1,0 +1,89 @@
+[
+ {
+  "file": "09-02-card1.svg",
+  "title": "SECS/GEM與EAP自動化",
+  "type": "summary",
+  "card": {
+   "type": "summary",
+   "title": "SECS/GEM與EAP自動化",
+   "points": [
+    "SECS/GEM包含底層傳輸(SECS-I/HSMS)、SECS-II資料結構與GEM行為模型。",
+    "GEM300標準群(E39/E87/E40/E94/E90)實現12吋晶圓廠全自動化與基板追蹤。",
+    "EAP作為中介層，協調MES與機台，執行配方驗證與異常互鎖機制。"
+   ],
+   "takeaway": "SECS/GEM與EAP建構半導體廠自動化通訊與控制的核心橋樑。"
+  }
+ },
+ {
+  "file": "09-02-card2.svg",
+  "title": "SECS-I 校驗碼計算公式",
+  "type": "formula",
+  "card": {
+   "type": "formula",
+   "title": "SECS-I 校驗碼計算公式",
+   "formula": "Checksum = (∑ₖ₌₁ᴺ Bₖ) mod 2¹⁶",
+   "symbols": [
+    [
+     "Checksum",
+     "16-bit無正負號整數校驗碼"
+    ],
+    [
+     "N",
+     "長度位元組指示之位元組總數"
+    ],
+    [
+     "Bₖ",
+     "第 k 個位元組之數值"
+    ]
+   ],
+   "note": "範圍涵蓋Header與Data欄位所有位元組，採大端序附加於末端。",
+   "takeaway": "校驗碼用於偵測SECS-I序列傳輸過程中的位元錯誤。"
+  }
+ },
+ {
+  "file": "09-02-card3.svg",
+  "title": "SECS-I 與 HSMS 協定比較",
+  "type": "compare",
+  "card": {
+   "type": "compare",
+   "title": "SECS-I 與 HSMS 協定比較",
+   "left": {
+    "name": "SECS-I (SEMI E4)",
+    "items": [
+     "基於 RS-232 序列傳輸",
+     "單一區塊受限於 257 位元組",
+     "採半雙工與字元級握手控制",
+     "主要用於早期 200 mm 晶圓廠"
+    ]
+   },
+   "right": {
+    "name": "HSMS (SEMI E37)",
+    "items": [
+     "基於 TCP/IP 乙太網路傳輸",
+     "單一封包長度可達約 4.29 GB",
+     "支援全雙工與 Session 管理",
+     "全面應用於 300 mm 全自動廠"
+    ]
+   },
+   "takeaway": "HSMS 以高頻寬 TCP/IP 取代 SECS-I，滿足巨量資料傳輸需求。"
+  }
+ },
+ {
+  "file": "09-02-card4.svg",
+  "title": "EAP 端對端自動開工流程",
+  "type": "flow",
+  "card": {
+   "type": "flow",
+   "title": "EAP 端對端自動開工流程",
+   "steps": [
+    "OHT 將 FOUP 放至載入埠",
+    "機台讀取載具 ID 與卡槽圖",
+    "EAP 向 MES 驗證批次資訊",
+    "EAP 執行配方參數防呆比對",
+    "EAP 建立 PJ 與 CJ 作業",
+    "EAP 下達 Start 並回報 MES"
+   ],
+   "takeaway": "EAP 透過嚴謹驗證與作業建立，確保機台自動化生產安全與正確。"
+  }
+ }
+]

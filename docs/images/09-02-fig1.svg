@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <defs>
+    <marker id="arrow-black" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#1A202C"/>
+    </marker>
+    <marker id="arrow-orange" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#C05621"/>
+    </marker>
+    <marker id="arrow-teal" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#319795"/>
+    </marker>
+  </defs>
+
+  <!-- 白色背景 -->
+  <rect width="800" height="450" fill="#ffffff"/>
+
+  <!-- 主標題 -->
+  <text x="400" y="32" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#1A202C">SEMI 通訊協定分層架構</text>
+
+  <!-- 左側：資料封裝與解包指示線 -->
+  <line x1="45" y1="90" x2="45" y2="380" stroke="#1A202C" stroke-width="2" marker-start="url(#arrow-black)" marker-end="url(#arrow-black)"/>
+  <rect x="20" y="215" width="50" height="40" fill="#ffffff"/>
+  <text x="45" y="232" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1A202C">封裝 ↓</text>
+  <text x="45" y="250" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1A202C">解包 ↑</text>
+
+  <!-- 頂層：訊息結構層 (SECS-II) -->
+  <g>
+    <rect x="120" y="60" width="630" height="80" rx="8" fill="#EDF2F7" stroke="#2B6CB0" stroke-width="2"/>
+    <path d="M 120 68 A 8 8 0 0 1 128 60 L 742 60 A 8 8 0 0 1 750 68 L 750 86 L 120 86 Z" fill="#2B6CB0"/>
+    <text x="435" y="78" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#ffffff">訊息結構層 (Message Structure Layer)</text>
+    <text x="435" y="106" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#2B6CB0">SEMI E5 (SECS-II)</text>
+    <text x="435" y="128" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1A202C">定義標準訊息格式、Stream &amp; Function、資料字典 (Data Items)</text>
+  </g>
+
+  <!-- 分叉連接線 (SECS-II -> SECS-I / HSMS) -->
+  <line x1="270" y1="140" x2="270" y2="178" stroke="#C05621" stroke-width="2" marker-end="url(#arrow-orange)"/>
+  <line x1="600" y1="140" x2="600" y2="178" stroke="#319795" stroke-width="2" marker-end="url(#arrow-teal)"/>
+
+  <!-- 左側傳統路徑：SECS-I (E4) -->
+  <g>
+    <rect x="120" y="185" width="300" height="90" rx="8" fill="#EDF2F7" stroke="#C05621" stroke-width="2"/>
+    <path d="M 120 193 A 8 8 0 0 1 128 185 L 412 185 A 8 8 0 0 1 420 193 L 420 211 L 120 211 Z" fill="#C05621"/>
+    <text x="270" y="203" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#ffffff">傳統序列傳輸架構</text>
+    <text x="270" y="232" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#C05621">SEMI E4 (SECS-I)</text>
+    <text x="270" y="252" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1A202C">半雙工交手 / 區塊拆分 (≤ 257 位元組)</text>
+    <text x="270" y="268" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1A202C">使用 16-bit Checksum 偵錯</text>
+  </g>
+
+  <!-- 左側連接線 (SECS-I -> RS-232) -->
+  <line x1="270" y1="275" x2="270" y2="308" stroke="#C05621" stroke-width="2" marker-end="url(#arrow-orange)"/>
+
+  <!-- 左側實體層：RS-232 -->
+  <g>
+    <rect x="120" y="315" width="300" height="75" rx="8" fill="#EDF2F7" stroke="#C05621" stroke-width="1.5"/>
+    <text x="270" y="340" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1A202C">實體介面：RS-232-C 序列埠</text>
+    <text x="270" y="360" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1A202C">點對點非同步串列傳輸</text>
+    <text x="270" y="378" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#C05621">應用：早期與 200 mm (8吋) 晶圓廠機台</text>
+  </g>
+
+  <!-- 右側高速路徑：HSMS (E37) -->
+  <g>
+    <rect x="450" y="185" width="300" height="90" rx="8" fill="#EDF2F7" stroke="#319795" stroke-width="2"/>
+    <path d="M 450 193 A 8 8 0 0 1 458 185 L 742 185 A 8 8 0 0 1 750 193 L 750 211 L 450 211 Z" fill="#319795"/>
+    <text x="600" y="203" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#ffffff">高速網路傳輸架構</text>
+    <text x="600" y="232" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#319795">SEMI E37 (HSMS)</text>
+    <text x="600" y="252" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1A202C">基於 TCP/IP / 單一訊息 (最高 4.29 GB)</text>
+    <text x="600" y="268" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1A202C">包含 Select / Deselect 連線狀態控制</text>
+  </g>
+
+  <!-- 右側連接線 (HSMS -> TCP/IP) -->
+  <line x1="600" y1="275" x2="600" y2="308" stroke="#319795" stroke-width="2" marker-end="url(#arrow-teal)"/>
+
+  <!-- 右側實體/網路層：TCP/IP & Ethernet -->
+  <g>
+    <rect x="450" y="315" width="300" height="75" rx="8" fill="#EDF2F7" stroke="#319795" stroke-width="1.5"/>
+    <text x="600" y="340" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1A202C">網路層：TCP/IP 與乙太網路</text>
+    <text x="600" y="360" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1A202C">高速雙向網路傳輸 (預設 Port 5000)</text>
+    <text x="600" y="378" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#319795">應用：現代 300 mm (12吋) 全自動化晶圓廠</text>
+  </g>
+
+  <!-- 底部說明文字 -->
+  <text x="400" y="425" text-anchor="middle" font-family="sans-serif" font-size="14" stroke="none" fill="#1A202C">註：上層 SECS-II 統一訊息內容，下層 SECS-I 與 HSMS 分別定義序列與網路之資料封裝傳輸協定</text>
+</svg>
