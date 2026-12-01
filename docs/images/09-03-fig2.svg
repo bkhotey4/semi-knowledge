@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="800" height="450" fill="#ffffff"/>
+  
+  <defs>
+    <marker id="arrow-dark" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#1e293b"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#059669"/>
+    </marker>
+  </defs>
+
+  <!-- 圖表標題 -->
+  <text x="400" y="30" font-family="sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#1e293b">MES 高可用性系統架構 (High Availability Architecture)</text>
+
+  <!-- 1. 用戶端層 -->
+  <rect x="180" y="50" width="440" height="40" rx="5" fill="#ffffff" stroke="#1e293b" stroke-width="2"/>
+  <text x="400" y="75" font-family="sans-serif" font-size="15" text-anchor="middle" fill="#1e293b">晶圓廠用戶端 (EAP / AMHS / 視窗 GUI 終端)</text>
+
+  <!-- 連接線: 用戶端 -> 負載平衡器 -->
+  <line x1="400" y1="90" x2="400" y2="114" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow-dark)"/>
+
+  <!-- 2. 負載平衡層 -->
+  <rect x="220" y="120" width="360" height="45" rx="6" fill="#059669"/>
+  <text x="400" y="147" font-family="sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#ffffff">高可用負載平衡器群 (L4/L7 Load Balancers)</text>
+
+  <!-- 連接線: 負載平衡器 -> 雙活應用伺服器 -->
+  <path d="M 330 165 L 270 199" stroke="#059669" stroke-width="2" fill="none" marker-end="url(#arrow-green)"/>
+  <path d="M 470 165 L 530 199" stroke="#059669" stroke-width="2" fill="none" marker-end="url(#arrow-green)"/>
+
+  <!-- 3. MES 應用伺服器叢集 (Active-Active) -->
+  <rect x="120" y="195" width="560" height="85" rx="8" fill="none" stroke="#2563eb" stroke-width="2" stroke-dasharray="6,4"/>
+  <text x="135" y="215" font-family="sans-serif" font-size="14" font-weight="bold" fill="#2563eb">雙活應用伺服器叢集 (Active-Active Cluster)</text>
+
+  <rect x="150" y="225" width="230" height="45" rx="6" fill="#2563eb"/>
+  <text x="265" y="252" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#ffffff">MES 伺服器 節點 1 (Active)</text>
+
+  <rect x="420" y="225" width="230" height="45" rx="6" fill="#2563eb"/>
+  <text x="535" y="252" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#ffffff">MES 伺服器 節點 2 (Active)</text>
+
+  <!-- 連接線: 應用伺服器 -> 資料庫層 -->
+  <path d="M 265 270 L 265 304" stroke="#2563eb" stroke-width="2" fill="none" marker-end="url(#arrow-blue)"/>
+  <path d="M 535 270 L 285 308" stroke="#2563eb" stroke-width="2" fill="none" marker-end="url(#arrow-blue)"/>
+
+  <!-- 4. 資料庫層 (Active-Passive) -->
+  <rect x="120" y="295" width="560" height="90" rx="8" fill="none" stroke="#1e293b" stroke-width="2" stroke-dasharray="6,4"/>
+  <text x="135" y="313" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b">主備資料庫叢集 (Database Layer)</text>
+
+  <!-- 主資料庫 -->
+  <rect x="150" y="322" width="220" height="50" rx="6" fill="#2563eb"/>
+  <text x="260" y="344" font-family="sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#ffffff">主資料庫 Primary</text>
+  <text x="260" y="362" font-family="sans-serif" font-size="14" text-anchor="middle" fill="#ffffff">(Active / 讀寫交易)</text>
+
+  <!-- 實時同步複製線 -->
+  <line x1="370" y1="347" x2="424" y2="347" stroke="#059669" stroke-width="3" marker-end="url(#arrow-green)"/>
+  <text x="397" y="337" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#059669">實時同步複製</text>
+
+  <!-- 備用資料庫 -->
+  <rect x="430" y="322" width="220" height="50" rx="6" fill="#d97706"/>
+  <text x="540" y="344" font-family="sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#ffffff">備用資料庫 Standby</text>
+  <text x="540" y="362" font-family="sans-serif" font-size="14" text-anchor="middle" fill="#ffffff">(Passive / 容錯切換)</text>
+
+  <!-- 連接線: 資料庫 -> 共享儲存 -->
+  <line x1="260" y1="372" x2="260" y2="399" stroke="#1e293b" stroke-width="2" stroke-dasharray="3,3"/>
+  <line x1="540" y1="372" x2="540" y2="399" stroke="#1e293b" stroke-width="2" stroke-dasharray="3,3"/>
+
+  <!-- 5. 共享儲存陣列 -->
+  <rect x="180" y="400" width="440" height="38" rx="5" fill="#1e293b"/>
+  <text x="400" y="424" font-family="sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#ffffff">共享儲存陣列 (SAN / Enterprise Dual-Controller Storage)</text>
+</svg>

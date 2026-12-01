@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <defs>
+    <marker id="arrow-start" viewBox="0 0 10 10" refX="3" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 10 0 L 0 5 L 10 10 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrow-end" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrow-grey-start" viewBox="0 0 10 10" refX="3" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 10 0 L 0 5 L 10 10 z" fill="#64748b"/>
+    </marker>
+    <marker id="arrow-grey-end" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#64748b"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="450" fill="#ffffff"/>
+
+  <!-- Title -->
+  <text x="35" y="30" font-family="sans-serif" font-size="18" font-weight="bold" fill="#0f172a">晶圓廠資訊流整合架構 (ISA-95)</text>
+
+  <!-- Level 4: Enterprise -->
+  <rect x="35" y="45" width="730" height="60" rx="6" fill="#f1f5f9" stroke="#64748b" stroke-width="1"/>
+  <text x="50" y="68" font-family="sans-serif" font-size="14" font-weight="bold" fill="#2563eb">Level 4: 企業營運層</text>
+  <rect x="250" y="52" width="300" height="46" rx="4" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+  <text x="400" y="71" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a" text-anchor="middle">ERP 系統</text>
+  <text x="400" y="88" font-family="sans-serif" font-size="12" fill="#64748b" text-anchor="middle">客戶訂單 / 產能規劃 / 物料需求</text>
+
+  <!-- Connector L4 - L3 -->
+  <line x1="400" y1="105" x2="400" y2="135" stroke="#64748b" stroke-width="2" marker-start="url(#arrow-grey-start)" marker-end="url(#arrow-grey-end)"/>
+  <text x="412" y="123" font-family="sans-serif" font-size="12" fill="#64748b">生產訂單 / WIP 回報</text>
+
+  <!-- Level 3: Manufacturing Execution -->
+  <rect x="35" y="140" width="730" height="105" rx="6" fill="#f1f5f9" stroke="#64748b" stroke-width="1"/>
+  <text x="50" y="163" font-family="sans-serif" font-size="14" font-weight="bold" fill="#2563eb">Level 3: 製造執行層</text>
+  
+  <rect x="55" y="175" width="160" height="55" rx="4" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+  <text x="135" y="198" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a" text-anchor="middle">RMS 配方管理</text>
+  <text x="135" y="216" font-family="sans-serif" font-size="12" fill="#64748b" text-anchor="middle">Recipe 驗證與下載</text>
+
+  <rect x="270" y="168" width="260" height="62" rx="4" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+  <text x="400" y="193" font-family="sans-serif" font-size="16" font-weight="bold" fill="#0f172a" text-anchor="middle">MES 核心大腦</text>
+  <text x="400" y="213" font-family="sans-serif" font-size="12" fill="#64748b" text-anchor="middle">WIP 追蹤 / 批次派發 / 工單管理</text>
+
+  <rect x="585" y="175" width="160" height="55" rx="4" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+  <text x="665" y="198" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a" text-anchor="middle">RTD 即時派工</text>
+  <text x="665" y="216" font-family="sans-serif" font-size="12" fill="#64748b" text-anchor="middle">動態優先級演算法</text>
+
+  <!-- Connectors inside L3 -->
+  <line x1="215" y1="202" x2="270" y2="202" stroke="#64748b" stroke-width="1.5" marker-start="url(#arrow-grey-start)" marker-end="url(#arrow-grey-end)"/>
+  <line x1="530" y1="202" x2="585" y2="202" stroke="#64748b" stroke-width="1.5" marker-start="url(#arrow-grey-start)" marker-end="url(#arrow-grey-end)"/>
+
+  <!-- Connector L3 - L2 -->
+  <line x1="400" y1="245" x2="400" y2="268" stroke="#64748b" stroke-width="2" marker-start="url(#arrow-grey-start)" marker-end="url(#arrow-grey-end)"/>
+  <text x="412" y="260" font-family="sans-serif" font-size="12" fill="#64748b">工單指令 / 狀態回報</text>
+
+  <!-- Level 2: Equipment Automation -->
+  <rect x="35" y="272" width="730" height="60" rx="6" fill="#f1f5f9" stroke="#64748b" stroke-width="1"/>
+  <text x="50" y="295" font-family="sans-serif" font-size="14" font-weight="bold" fill="#2563eb">Level 2: 設備自動化層</text>
+  <rect x="250" y="279" width="300" height="46" rx="4" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+  <text x="400" y="298" font-family="sans-serif" font-size="15" font-weight="bold" fill="#0f172a" text-anchor="middle">EAP 控制伺服器</text>
+  <text x="400" y="315" font-family="sans-serif" font-size="12" fill="#64748b" text-anchor="middle">通訊協定轉換 / 事件處理 / 命令執行</text>
+
+  <!-- Connector L2 - L1 -->
+  <line x1="400" y1="332" x2="400" y2="355" stroke="#2563eb" stroke-width="2" marker-start="url(#arrow-start)" marker-end="url(#arrow-end)"/>
+  <text x="412" y="348" font-family="sans-serif" font-size="13" font-weight="bold" fill="#2563eb">SECS / GEM (HSMS 通訊協定)</text>
+
+  <!-- Level 1: Equipment & Sensors -->
+  <rect x="35" y="358" width="730" height="75" rx="6" fill="#f1f5f9" stroke="#64748b" stroke-width="1"/>
+  <text x="50" y="380" font-family="sans-serif" font-size="14" font-weight="bold" fill="#2563eb">Level 1/0: 實體設備與感測器層</text>
+  
+  <rect x="150" y="383" width="140" height="42" rx="4" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+  <text x="220" y="408" font-family="sans-serif" font-size="14" fill="#0f172a" text-anchor="middle">微影曝光機台</text>
+
+  <rect x="330" y="383" width="140" height="42" rx="4" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+  <text x="400" y="408" font-family="sans-serif" font-size="14" fill="#0f172a" text-anchor="middle">電漿蝕刻機台</text>
+
+  <rect x="510" y="383" width="140" height="42" rx="4" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+  <text x="580" y="408" font-family="sans-serif" font-size="14" fill="#0f172a" text-anchor="middle">薄膜沉積機台</text>
+</svg>
