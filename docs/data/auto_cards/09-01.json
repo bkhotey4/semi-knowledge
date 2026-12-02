@@ -22,7 +22,7 @@
   "card": {
    "type": "formula",
    "title": "潔淨度等級與生產指標公式",
-   "formula": "Cn = 10^N * (0.1/D)^2.2 與 WIP = TH * CT",
+   "formula": "Cn = 10^N * (0.1/D)^2.08 與 WIP = TH * CT",
    "symbols": [
     [
      "Cn",
