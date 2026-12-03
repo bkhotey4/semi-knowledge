@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <rect width="800" height="450" fill="#ffffff"/>
+  
+  <defs>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563EB"/>
+    </marker>
+    <marker id="arrow-purple" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7C3AED"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+    <marker id="arrow-dark" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1E293B"/>
+    </marker>
+  </defs>
+
+  <!-- 圖名 -->
+  <text x="30" y="38" font-family="sans-serif" font-size="18" font-weight="bold" fill="#1E293B">解耦運算架構示意圖</text>
+
+  <!-- MES 系統 -->
+  <rect x="520" y="15" width="250" height="40" rx="5" fill="#ffffff" stroke="#059669" stroke-width="2"/>
+  <text x="645" y="40" font-family="sans-serif" font-size="15" font-weight="bold" fill="#059669" text-anchor="middle">MES 系統 (製造執行系統)</text>
+
+  <!-- 上方：機台即時控制層 -->
+  <rect x="30" y="70" width="740" height="125" rx="6" fill="#ffffff" stroke="#2563EB" stroke-width="2"/>
+  <text x="45" y="93" font-family="sans-serif" font-size="15" font-weight="bold" fill="#2563EB">機台即時控制層 (Cleanroom / Tool)</text>
+
+  <!-- 左側：感測器與致動器 -->
+  <rect x="45" y="105" width="200" height="75" rx="4" fill="#ffffff" stroke="#2563EB" stroke-width="1.5"/>
+  <text x="145" y="133" font-family="sans-serif" font-size="14" fill="#1E293B" text-anchor="middle">反應腔體 / 感測器</text>
+  <text x="145" y="158" font-family="sans-serif" font-size="14" fill="#1E293B" text-anchor="middle">致動器與載台 (Stage)</text>
+
+  <!-- 左側箭頭：毫秒級控制迴路 -->
+  <path d="M 245 130 L 365 130" stroke="#2563EB" stroke-width="2" marker-end="url(#arrow-blue)"/>
+  <path d="M 365 155 L 245 155" stroke="#2563EB" stroke-width="2" marker-end="url(#arrow-blue)"/>
+  <text x="305" y="122" font-family="sans-serif" font-size="14" font-weight="bold" fill="#2563EB" text-anchor="middle">毫秒級控制迴路</text>
+  <text x="305" y="172" font-family="sans-serif" font-size="14" fill="#2563EB" text-anchor="middle">(&lt;100 µs 決定性)</text>
+
+  <!-- 右側：即時控制工業電腦 (RT-IPC) -->
+  <rect x="365" y="105" width="200" height="75" rx="4" fill="#ffffff" stroke="#2563EB" stroke-width="1.5"/>
+  <text x="465" y="133" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1E293B" text-anchor="middle">即時控制工業電腦</text>
+  <text x="465" y="158" font-family="sans-serif" font-size="14" fill="#2563EB" text-anchor="middle">(RT-IPC / RTOS)</text>
+
+  <!-- 向上連接 MES 系統 -->
+  <path d="M 465 105 L 465 35 L 520 35" fill="none" stroke="#059669" stroke-width="2" stroke-dasharray="4,4" marker-end="url(#arrow-green)"/>
+  <text x="475" y="60" font-family="sans-serif" font-size="14" font-weight="bold" fill="#059669">向上連接 MES 系統</text>
+
+  <!-- 中間：傳輸介面 -->
+  <rect x="30" y="210" width="740" height="35" rx="4" fill="#ffffff" stroke="#1E293B" stroke-width="1.5" stroke-dasharray="6,3"/>
+  <text x="350" y="233" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1E293B" text-anchor="middle">高速傳輸介面 (PCIe / 10GbE / 100GbE 光纖 / RDMA)</text>
+
+  <!-- 下方：遠端高算力伺服器叢集 -->
+  <rect x="30" y="260" width="740" height="165" rx="6" fill="#ffffff" stroke="#7C3AED" stroke-width="2"/>
+  <text x="45" y="283" font-family="sans-serif" font-size="15" font-weight="bold" fill="#7C3AED">遠端高算力伺服器叢集 (Sub-Fab HPC Cluster)</text>
+
+  <!-- HPC 刀鋒伺服器 -->
+  <rect x="45" y="298" width="340" height="110" rx="4" fill="#ffffff" stroke="#7C3AED" stroke-width="1.5"/>
+  <text x="215" y="325" font-family="sans-serif" font-size="15" font-weight="bold" fill="#7C3AED" text-anchor="middle">HPC 刀鋒伺服器 (GPU / FPGA)</text>
+  <text x="215" y="355" font-family="sans-serif" font-size="14" fill="#1E293B" text-anchor="middle">• 巨量影像與點雲重建</text>
+  <text x="215" y="385" font-family="sans-serif" font-size="14" fill="#1E293B" text-anchor="middle">• 先進製程控制 (APC) 演算法</text>
+
+  <!-- 高效能儲存陣列 -->
+  <rect x="415" y="298" width="340" height="110" rx="4" fill="#ffffff" stroke="#7C3AED" stroke-width="1.5"/>
+  <text x="585" y="325" font-family="sans-serif" font-size="15" font-weight="bold" fill="#7C3AED" text-anchor="middle">高效能儲存與預測維護</text>
+  <text x="585" y="355" font-family="sans-serif" font-size="14" fill="#1E293B" text-anchor="middle">• RAID 10 / NVMe 快取陣列</text>
+  <text x="585" y="385" font-family="sans-serif" font-size="14" fill="#1E293B" text-anchor="middle">• 預測性維護 (PdM) 數據分析</text>
+
+  <!-- 右側：資料與影像運算流 -->
+  <path d="M 680 180 L 680 295" stroke="#7C3AED" stroke-width="2.5" marker-end="url(#arrow-purple)"/>
+  <text x="690" y="233" font-family="sans-serif" font-size="14" font-weight="bold" fill="#7C3AED">資料與影像運算流</text>
+
+  <!-- 右側：APC 參數補償回傳 -->
+  <path d="M 610 295 L 610 180" stroke="#2563EB" stroke-width="2" stroke-dasharray="4,4" marker-end="url(#arrow-blue)"/>
+  <text x="602" y="233" font-family="sans-serif" font-size="14" fill="#2563EB" text-anchor="end">APC 補償回饋</text>
+</svg>
