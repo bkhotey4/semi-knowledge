@@ -1,0 +1,60 @@
+<svg viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg">
+  <!-- 背景 -->
+  <rect width="800" height="450" fill="#ffffff"/>
+  
+  <!-- 定義箭頭標記 -->
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="0" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#333333"/>
+    </marker>
+  </defs>
+
+  <!-- 標題 -->
+  <text x="400" y="30" font-family="sans-serif" font-size="20" font-weight="bold" text-anchor="middle">圖 47-1 良率管理系統 (YMS) 架構與資料流向示意圖</text>
+
+  <!-- 頂層：分析應用層 -->
+  <rect x="50" y="60" width="700" height="100" rx="5" fill="#FFF3E0" stroke="#E65100" stroke-width="2"/>
+  <text x="65" y="85" font-family="sans-serif" font-size="16" font-weight="bold" fill="#E65100">分析應用層 (Analysis Application Layer)</text>
+  
+  <rect x="80" y="100" width="180" height="45" rx="3" fill="#ffffff" stroke="#E65100"/>
+  <text x="170" y="128" font-family="sans-serif" font-size="14" text-anchor="middle">統計製程控制 (SPC)</text>
+  
+  <rect x="310" y="100" width="180" height="45" rx="3" fill="#ffffff" stroke="#E65100"/>
+  <text x="400" y="128" font-family="sans-serif" font-size="14" text-anchor="middle">失效圖樣識別 (SPR)</text>
+  
+  <rect x="540" y="100" width="180" height="45" rx="3" fill="#ffffff" stroke="#E65100"/>
+  <text x="630" y="128" font-family="sans-serif" font-size="14" text-anchor="middle">共通性分析</text>
+
+  <!-- 中間層：資料倉儲層 -->
+  <rect x="50" y="190" width="700" height="100" rx="5" fill="#E8F5E9" stroke="#2E7D32" stroke-width="2"/>
+  <text x="65" y="215" font-family="sans-serif" font-size="16" font-weight="bold" fill="#2E7D32">資料倉儲與處理層 (Data Warehouse Layer)</text>
+  
+  <rect x="80" y="230" width="250" height="45" rx="3" fill="#ffffff" stroke="#2E7D32"/>
+  <text x="205" y="258" font-family="sans-serif" font-size="14" text-anchor="middle">ETL 處理 (擷取/轉換/載入)</text>
+  
+  <rect x="470" y="230" width="250" height="45" rx="3" fill="#ffffff" stroke="#2E7D32"/>
+  <text x="595" y="258" font-family="sans-serif" font-size="14" text-anchor="middle">中央資料倉儲 / 湖倉一體</text>
+
+  <!-- 底層：資料擷取層 -->
+  <rect x="50" y="320" width="700" height="100" rx="5" fill="#E3F2FD" stroke="#1565C0" stroke-width="2"/>
+  <text x="65" y="345" font-family="sans-serif" font-size="16" font-weight="bold" fill="#1565C0">資料擷取層 (Data Ingestion Layer)</text>
+  
+  <rect x="80" y="360" width="180" height="45" rx="3" fill="#ffffff" stroke="#1565C0"/>
+  <text x="170" y="388" font-family="sans-serif" font-size="14" text-anchor="middle">製造執行系統 (MES)</text>
+  
+  <rect x="310" y="360" width="180" height="45" rx="3" fill="#ffffff" stroke="#1565C0"/>
+  <text x="400" y="388" font-family="sans-serif" font-size="14" text-anchor="middle">機台故障偵測 (FDC)</text>
+  
+  <rect x="540" y="360" width="180" height="45" rx="3" fill="#ffffff" stroke="#1565C0"/>
+  <text x="630" y="388" font-family="sans-serif" font-size="14" text-anchor="middle">檢測與量測設備</text>
+
+  <!-- 資料流向箭頭 -->
+  <line x1="400" y1="320" x2="400" y2="297" stroke="#333333" stroke-width="2" marker-end="url(#arrowhead)"/>
+  <line x1="400" y1="190" x2="400" y2="167" stroke="#333333" stroke-width="2" marker-end="url(#arrowhead)"/>
+  
+  <!-- 側邊標註 -->
+  <path d="M 770 380 L 770 100" fill="none" stroke="#333333" stroke-width="2" marker-end="url(#arrowhead)"/>
+  <text x="785" y="240" font-family="sans-serif" font-size="14" transform="rotate(90 785,240)" text-anchor="middle">資料價值提煉與智慧化</text>
+  <text x="25" y="240" font-family="sans-serif" font-size="14" transform="rotate(-90 25,240)" text-anchor="middle">資料流向 (Data Flow)</text>
+
+</svg>
