@@ -1,0 +1,98 @@
+[
+ {
+  "file": "09-07-card1.svg",
+  "title": "Interface A 與資料擷取核心",
+  "type": "summary",
+  "card": {
+   "type": "summary",
+   "title": "Interface A 與資料擷取核心",
+   "points": [
+    "採「控制與資料分離」架構，Port A 負責控制，Port B 專司高頻資料收集。",
+    "解決 SECS/GEM 單一鏈路頻寬競爭，避免海量資料傳輸造成控制指令延遲。",
+    "基於 SEMI E120/E125/E132/E134 標準，實現物件導向與標準化語義建模。",
+    "支援多客戶端同時連線，滿足 FDC、APC 與良率管理系統的多樣化數據需求。"
+   ],
+   "takeaway": "透過控制與資料路徑分離，實現先進製程所需的高頻率、大容量數據採集。"
+  }
+ },
+ {
+  "file": "09-07-card2.svg",
+  "title": "SECS/GEM 與 Interface A 比較",
+  "type": "compare",
+  "card": {
+   "type": "compare",
+   "title": "SECS/GEM 與 Interface A 比較",
+   "left": {
+    "name": "SECS/GEM",
+    "items": [
+     "單一鏈路承載控制與資料",
+     "參數命名由廠商自訂無標準",
+     "取樣頻率低（典型值 1 Hz）",
+     "僅支援單一 Host 連線"
+    ]
+   },
+   "right": {
+    "name": "Interface A (EDA)",
+    "items": [
+     "控制與資料路徑徹底分離",
+     "E120/E125 階層化物件模型",
+     "支援高頻取樣（可達 100Hz+）",
+     "支援多客戶端同時訂閱"
+    ]
+   },
+   "takeaway": "Interface A 克服了傳統協定的頻寬瓶頸與語義混亂，為大數據分析奠定基礎。"
+  }
+ },
+ {
+  "file": "09-07-card3.svg",
+  "title": "EDA 資料通量估算公式",
+  "type": "formula",
+  "card": {
+   "type": "formula",
+   "title": "EDA 資料通量估算公式",
+   "formula": "Rtotal = (Σ (fs,i * Nc,i * Bi)) * (1 + α)",
+   "symbols": [
+    [
+     "Rtotal",
+     "總傳輸速率 (Bytes/sec)"
+    ],
+    [
+     "fs,i",
+     "第 i 組資料之取樣頻率 (Hz)"
+    ],
+    [
+     "Nc,i",
+     "第 i 組資料之通道數量"
+    ],
+    [
+     "Bi",
+     "採樣點資料長度 (Bytes)"
+    ],
+    [
+     "α",
+     "協定開銷係數"
+    ]
+   ],
+   "note": "Freeze 2 (XML) α 典型值 2.0-5.0；Freeze 3 (gRPC) 典型值 0.2-0.5。",
+   "takeaway": "總通量受取樣頻率、通道數及協定格式影響，Freeze 3 可顯著降低頻寬負擔。"
+  }
+ },
+ {
+  "file": "09-07-card4.svg",
+  "title": "資料收集計畫 (DCP) 執行流程",
+  "type": "flow",
+  "card": {
+   "type": "flow",
+   "title": "資料收集計畫 (DCP) 執行流程",
+   "steps": [
+    "定義 CDM 模型與參數",
+    "客戶端下載 DCP 至設備",
+    "偵測開始觸發事件",
+    "執行高頻取樣與緩衝",
+    "偵測停止觸發事件",
+    "資料封裝並回傳主機"
+   ],
+   "takeaway": "DCP 透過預設的觸發條件與取樣策略，實現彈性且精確的製程監控。"
+  }
+ }
+]
