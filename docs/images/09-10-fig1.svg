@@ -1,0 +1,47 @@
+<svg viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="450" fill="#ffffff"/>
+  
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="0" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#333333"/>
+    </marker>
+  </defs>
+
+  <rect x="40" y="60" width="320" height="340" rx="10" fill="#f0f7ff" stroke="#0056b3" stroke-width="2"/>
+  <text x="200" y="45" font-family="sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#0056b3">實體空間 (Physical Space)</text>
+  
+  <rect x="70" y="100" width="260" height="120" rx="5" fill="#ffffff" stroke="#333333" stroke-width="1.5"/>
+  <text x="200" y="130" font-family="sans-serif" font-size="16" text-anchor="middle" fill="#333333">半導體生產設備</text>
+  <text x="200" y="155" font-family="sans-serif" font-size="14" text-anchor="middle" fill="#666666">(機台、腔體、晶圓)</text>
+  
+  <rect x="70" y="250" width="260" height="120" rx="5" fill="#ffffff" stroke="#333333" stroke-width="1.5"/>
+  <text x="200" y="280" font-family="sans-serif" font-size="16" text-anchor="middle" fill="#333333">感測器與致動器</text>
+  <text x="200" y="305" font-family="sans-serif" font-size="14" text-anchor="middle" fill="#666666">(壓力、流量、RF 功率)</text>
+
+  <rect x="440" y="60" width="320" height="340" rx="10" fill="#f6fff6" stroke="#2e7d32" stroke-width="2"/>
+  <text x="600" y="45" font-family="sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#2e7d32">虛擬空間 (Virtual Space)</text>
+
+  <rect x="470" y="90" width="260" height="70" rx="5" fill="#ffffff" stroke="#2e7d32" stroke-width="1.5"/>
+  <text x="600" y="120" font-family="sans-serif" font-size="16" text-anchor="middle" fill="#333333">全廠級模型 (Fab Level)</text>
+  <text x="600" y="140" font-family="sans-serif" font-size="14" text-anchor="middle" fill="#666666">WIP 平衡、AMHS 邏輯</text>
+
+  <rect x="470" y="180" width="260" height="70" rx="5" fill="#ffffff" stroke="#2e7d32" stroke-width="1.5"/>
+  <text x="600" y="210" font-family="sans-serif" font-size="16" text-anchor="middle" fill="#333333">產線級模型 (Line Level)</text>
+  <text x="600" y="230" font-family="sans-serif" font-size="14" text-anchor="middle" fill="#666666">Q-Time、腔體匹配</text>
+
+  <rect x="470" y="270" width="260" height="110" rx="5" fill="#ffffff" stroke="#2e7d32" stroke-width="1.5"/>
+  <text x="600" y="300" font-family="sans-serif" font-size="16" text-anchor="middle" fill="#333333">機台級模型 (Equipment Level)</text>
+  <text x="600" y="325" font-family="sans-serif" font-size="14" text-anchor="middle" fill="#d32f2f">物理模型 (CFD/電漿)</text>
+  <text x="600" y="350" font-family="sans-serif" font-size="14" text-anchor="middle" fill="#1976d2">統計模型 (FDC/ML)</text>
+
+  <line x1="600" y1="270" x2="600" y2="250" stroke="#2e7d32" stroke-width="2" marker-end="url(#arrowhead)"/>
+  <line x1="600" y1="180" x2="600" y2="160" stroke="#2e7d32" stroke-width="2" marker-end="url(#arrowhead)"/>
+
+  <path d="M 360 160 L 430 160" stroke="#333333" stroke-width="3" fill="none" marker-end="url(#arrowhead)"/>
+  <text x="400" y="150" font-family="sans-serif" font-size="14" text-anchor="middle" fill="#333333">即時數據流</text>
+
+  <path d="M 440 320 L 370 320" stroke="#333333" stroke-width="3" fill="none" marker-end="url(#arrowhead)"/>
+  <text x="400" y="345" font-family="sans-serif" font-size="14" text-anchor="middle" fill="#333333">控制指令</text>
+
+  <text x="400" y="430" font-family="sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#333333">圖：半導體製造數位分身多層級架構示意圖</text>
+</svg>
