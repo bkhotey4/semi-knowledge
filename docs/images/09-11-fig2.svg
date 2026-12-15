@@ -1,0 +1,39 @@
+<svg viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="450" fill="#ffffff"/>
+  
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="0" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#333333"/>
+    </marker>
+  </defs>
+
+  <rect x="100" y="20" width="600" height="100" rx="10" fill="#e3f2fd" stroke="#333333" stroke-width="2"/>
+  <text x="400" y="50" font-family="sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#333333">頂層：公有雲 (Public Cloud)</text>
+  <text x="400" y="80" font-family="sans-serif" font-size="14" text-anchor="middle" fill="#333333">大數據分析 (Big Data) | 深度學習模型訓練 (Model Training)</text>
+  <text x="400" y="100" font-family="sans-serif" font-size="14" text-anchor="middle" fill="#333333">跨廠區良率關聯分析 | 長週期趨勢預測</text>
+
+  <rect x="100" y="180" width="600" height="120" rx="10" fill="#e8f5e9" stroke="#333333" stroke-width="2"/>
+  <text x="400" y="210" font-family="sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#333333">中層：廠內私有雲 (On-premise)</text>
+  <text x="400" y="240" font-family="sans-serif" font-size="14" text-anchor="middle" fill="#333333">資料治理 (Data Governance) | 製造執行系統 (MES)</text>
+  <text x="400" y="260" font-family="sans-serif" font-size="14" text-anchor="middle" fill="#333333">即時製程控制 (APC/FDC) | 資料脫敏與去識別化</text>
+  <text x="400" y="280" font-family="sans-serif" font-size="14" text-anchor="middle" fill="#333333">在地端資料湖 (Local Data Lake)</text>
+
+  <rect x="100" y="350" width="600" height="80" rx="10" fill="#f5f5f5" stroke="#333333" stroke-width="2"/>
+  <text x="400" y="375" font-family="sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#333333">底層：邊緣運算與機台端 (Edge)</text>
+  <text x="400" y="400" font-family="sans-serif" font-size="14" text-anchor="middle" fill="#333333">機台感測器 (Sensors) | 邊緣運算節點 (Edge Node)</text>
+  <text x="400" y="420" font-family="sans-serif" font-size="14" text-anchor="middle" fill="#333333">毫秒級即時補償指令 | 原始特徵提取</text>
+
+  <line x1="350" y1="120" x2="350" y2="180" stroke="#333333" stroke-width="2" marker-end="url(#arrowhead)"/>
+  <line x1="370" y1="180" x2="370" y2="120" stroke="#333333" stroke-width="2" marker-end="url(#arrowhead)"/>
+  <rect x="380" y="135" width="160" height="30" rx="5" fill="#ffffff" stroke="#333333" stroke-dasharray="4"/>
+  <text x="460" y="155" font-family="sans-serif" font-size="14" text-anchor="middle" fill="#333333">防火牆與加密閘道</text>
+
+  <line x1="350" y1="300" x2="350" y2="350" stroke="#333333" stroke-width="2" marker-end="url(#arrowhead)"/>
+  <line x1="370" y1="350" x2="370" y2="300" stroke="#333333" stroke-width="2" marker-end="url(#arrowhead)"/>
+  <rect x="380" y="310" width="160" height="30" rx="5" fill="#ffffff" stroke="#333333" stroke-dasharray="4"/>
+  <text x="460" y="330" font-family="sans-serif" font-size="14" text-anchor="middle" fill="#333333">低延遲專用網路</text>
+
+  <text x="710" y="75" font-family="sans-serif" font-size="14" fill="#333333" transform="rotate(90 710,75)">高算力 / 長週期</text>
+  <text x="710" y="240" font-family="sans-serif" font-size="14" fill="#333333" transform="rotate(90 710,240)">資料安全 / 治理</text>
+  <text x="710" y="390" font-family="sans-serif" font-size="14" fill="#333333" transform="rotate(90 710,390)">極低延遲 / 即時</text>
+</svg>
