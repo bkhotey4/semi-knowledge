@@ -1,0 +1,32 @@
+<svg viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="450" fill="#ffffff"/>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#333333" />
+    </marker>
+  </defs>
+  <text x="400" y="40" font-family="sans-serif" font-size="20" font-weight="bold" text-anchor="middle" fill="#333333">潔淨室階梯壓差控制示意圖</text>
+  <rect x="50" y="80" width="220" height="180" fill="#fffde7" stroke="#333333" stroke-width="2"/>
+  <rect x="270" y="80" width="220" height="180" fill="#e1f5fe" stroke="#333333" stroke-width="2"/>
+  <rect x="490" y="80" width="220" height="180" fill="#f5f5f5" stroke="#333333" stroke-width="2"/>
+  <text x="160" y="120" font-family="sans-serif" font-size="16" text-anchor="middle" fill="#333333">黃光製程區</text>
+  <text x="160" y="145" font-family="sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#333333">P3</text>
+  <text x="160" y="170" font-family="sans-serif" font-size="14" text-anchor="middle" fill="#333333">(典型值 30 Pa)</text>
+  <text x="380" y="120" font-family="sans-serif" font-size="16" text-anchor="middle" fill="#333333">一般製程區</text>
+  <text x="380" y="145" font-family="sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#333333">P2</text>
+  <text x="380" y="170" font-family="sans-serif" font-size="14" text-anchor="middle" fill="#333333">(典型值 15 Pa)</text>
+  <text x="600" y="120" font-family="sans-serif" font-size="16" text-anchor="middle" fill="#333333">外部走廊</text>
+  <text x="600" y="145" font-family="sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#333333">P1</text>
+  <text x="600" y="170" font-family="sans-serif" font-size="14" text-anchor="middle" fill="#333333">(典型值 5 Pa)</text>
+  <line x1="240" y1="200" x2="300" y2="200" stroke="#333333" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="460" y1="200" x2="520" y2="200" stroke="#333333" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="270" y="225" font-family="sans-serif" font-size="14" text-anchor="middle" fill="#333333">氣流流向</text>
+  <text x="490" y="225" font-family="sans-serif" font-size="14" text-anchor="middle" fill="#333333">氣流流向</text>
+  <line x1="100" y1="400" x2="700" y2="400" stroke="#333333" stroke-width="1"/>
+  <line x1="100" y1="400" x2="100" y2="300" stroke="#333333" stroke-width="1"/>
+  <text x="700" y="420" font-family="sans-serif" font-size="14" text-anchor="end" fill="#333333">空間位置</text>
+  <text x="90" y="300" font-family="sans-serif" font-size="14" text-anchor="end" fill="#333333">靜壓 (Pa)</text>
+  <path d="M 100 320 L 270 320 L 270 350 L 490 350 L 490 380 L 650 380" fill="none" stroke="#333333" stroke-width="3"/>
+  <text x="400" y="440" font-family="sans-serif" font-size="16" text-anchor="middle" font-weight="bold" fill="#333333">壓差梯度關係：P3 &gt; P2 &gt; P1</text>
+  <text x="400" y="280" font-family="sans-serif" font-size="14" text-anchor="middle" fill="#333333" font-style="italic">※ 正壓設計防止外部微粒逆向滲入關鍵製程區</text>
+</svg>
