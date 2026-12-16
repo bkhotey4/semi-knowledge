@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="sans-serif">
+<rect width="800" height="450" fill="#ffffff"/>
+<defs><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1565c0"/></marker></defs>
+<text x="400" y="34" text-anchor="middle" font-size="18" fill="#37474f" font-weight="bold">分支死角比 L/D：短死角與長死角</text>
+<g>
+<rect x="40" y="90" width="320" height="44" fill="#e3f2fd" stroke="#1565c0" stroke-width="2"/>
+<line x1="60" y1="112" x2="340" y2="112" stroke="#1565c0" stroke-width="2" marker-end="url(#b)"/>
+<text x="200" y="80" text-anchor="middle" font-size="14" fill="#1565c0">主管：紊流高速流動</text>
+<rect x="185" y="134" width="30" height="50" fill="#e3f2fd" stroke="#1565c0" stroke-width="2"/>
+<path d="M190,140 q10,12 0,24 M210,140 q-10,12 0,24" stroke="#1565c0" fill="none" stroke-width="1.5"/>
+<rect x="175" y="184" width="50" height="16" fill="#90a4ae" stroke="#37474f"/>
+<text x="245" y="197" font-size="14" fill="#37474f">隔膜閥</text>
+<line x1="160" y1="134" x2="160" y2="184" stroke="#2e7d32" stroke-width="1.5"/>
+<text x="150" y="164" text-anchor="end" font-size="14" fill="#2e7d32">L</text>
+<line x1="185" y1="215" x2="215" y2="215" stroke="#2e7d32" stroke-width="1.5"/>
+<text x="200" y="235" text-anchor="middle" font-size="14" fill="#2e7d32">D</text>
+<text x="200" y="275" text-anchor="middle" font-size="16" fill="#2e7d32" font-weight="bold">L/D 小（例如 ≤ 3）</text>
+<text x="200" y="300" text-anchor="middle" font-size="14" fill="#37474f">主管渦流能把分支內的水帶走</text>
+<text x="200" y="322" text-anchor="middle" font-size="14" fill="#37474f">不易滋生生物膜</text>
+</g>
+<g>
+<rect x="440" y="90" width="320" height="44" fill="#e3f2fd" stroke="#1565c0" stroke-width="2"/>
+<line x1="460" y1="112" x2="740" y2="112" stroke="#1565c0" stroke-width="2" marker-end="url(#b)"/>
+<text x="600" y="80" text-anchor="middle" font-size="14" fill="#1565c0">主管：紊流高速流動</text>
+<rect x="585" y="134" width="30" height="120" fill="#fff3e0" stroke="#e65100" stroke-width="2"/>
+<path d="M590,140 q10,12 0,24 M610,140 q-10,12 0,24" stroke="#1565c0" fill="none" stroke-width="1.5"/>
+<circle cx="594" cy="215" r="3" fill="#e65100"/><circle cx="606" cy="228" r="3" fill="#e65100"/><circle cx="597" cy="240" r="3" fill="#e65100"/><circle cx="607" cy="202" r="3" fill="#e65100"/>
+<rect x="575" y="254" width="50" height="16" fill="#90a4ae" stroke="#37474f"/>
+<text x="645" y="267" font-size="14" fill="#37474f">隔膜閥</text>
+<line x1="560" y1="134" x2="560" y2="254" stroke="#e65100" stroke-width="1.5"/>
+<text x="550" y="199" text-anchor="end" font-size="14" fill="#e65100">L</text>
+<text x="635" y="225" font-size="14" fill="#e65100">停滯區</text>
+<text x="600" y="300" text-anchor="middle" font-size="16" fill="#e65100" font-weight="bold">L/D 大</text>
+<text x="600" y="322" text-anchor="middle" font-size="14" fill="#37474f">閥前的水長時間停滯</text>
+<text x="600" y="344" text-anchor="middle" font-size="14" fill="#37474f">細菌滋生後反向污染主迴路</text>
+</g>
+<text x="400" y="400" text-anchor="middle" font-size="15" fill="#37474f">L：主管內壁到閥門密封座的距離　D：分支管內徑</text>
+<text x="400" y="425" text-anchor="middle" font-size="14" fill="#37474f">先進製程常要求 L/D ≤ 3，越小越好</text>
+</svg>

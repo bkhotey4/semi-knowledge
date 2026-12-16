@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="sans-serif">
+<rect width="800" height="450" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#37474f"/></marker></defs>
+<text x="400" y="34" text-anchor="middle" font-size="18" fill="#37474f" font-weight="bold">超純水系統三段式處理流程</text>
+<rect x="20" y="60" width="230" height="40" rx="6" fill="#e3f2fd" stroke="#1565c0"/>
+<text x="135" y="86" text-anchor="middle" font-size="16" fill="#1565c0" font-weight="bold">① 前處理</text>
+<rect x="285" y="60" width="230" height="40" rx="6" fill="#e8f5e9" stroke="#2e7d32"/>
+<text x="400" y="86" text-anchor="middle" font-size="16" fill="#2e7d32" font-weight="bold">② 一次純水系統</text>
+<rect x="550" y="60" width="230" height="40" rx="6" fill="#fff3e0" stroke="#e65100"/>
+<text x="665" y="86" text-anchor="middle" font-size="16" fill="#e65100" font-weight="bold">③ 精處理拋光迴路</text>
+<g font-size="14" fill="#37474f" text-anchor="middle">
+<rect x="20" y="125" width="105" height="56" rx="5" fill="#ffffff" stroke="#1565c0"/><text x="72" y="149">原水</text><text x="72" y="168">（自來水）</text>
+<rect x="145" y="125" width="105" height="56" rx="5" fill="#ffffff" stroke="#1565c0"/><text x="197" y="149">多介質過濾</text><text x="197" y="168">活性碳・軟化</text>
+<rect x="285" y="125" width="105" height="56" rx="5" fill="#ffffff" stroke="#2e7d32"/><text x="337" y="149">逆滲透</text><text x="337" y="168">RO</text>
+<rect x="410" y="125" width="105" height="56" rx="5" fill="#ffffff" stroke="#2e7d32"/><text x="462" y="149">電去離子</text><text x="462" y="168">EDI</text>
+<rect x="550" y="125" width="105" height="56" rx="5" fill="#ffffff" stroke="#e65100"/><text x="602" y="149">純水儲槽</text><text x="602" y="168">（緩衝）</text>
+<rect x="675" y="125" width="105" height="56" rx="5" fill="#ffffff" stroke="#e65100"/><text x="727" y="149">185 nm UV</text><text x="727" y="168">氧化 TOC</text>
+<rect x="675" y="225" width="105" height="56" rx="5" fill="#ffffff" stroke="#e65100"/><text x="727" y="249">脫氣膜</text><text x="727" y="268">去除溶氧</text>
+<rect x="550" y="225" width="105" height="56" rx="5" fill="#ffffff" stroke="#e65100"/><text x="602" y="249">拋光混床</text><text x="602" y="268">捕捉離子</text>
+<rect x="410" y="225" width="105" height="56" rx="5" fill="#ffffff" stroke="#e65100"/><text x="462" y="249">終端 UF</text><text x="462" y="268">截留微粒</text>
+<rect x="225" y="225" width="150" height="56" rx="5" fill="#f3e5f5" stroke="#6a1b9a"/><text x="300" y="249">供水管網</text><text x="300" y="268">→ 使用點（POU）</text>
+</g>
+<g stroke="#37474f" stroke-width="2" fill="none" marker-end="url(#a)">
+<line x1="125" y1="153" x2="143" y2="153"/><line x1="250" y1="153" x2="283" y2="153"/><line x1="390" y1="153" x2="408" y2="153"/>
+<line x1="515" y1="153" x2="548" y2="153"/><line x1="655" y1="153" x2="673" y2="153"/>
+<line x1="727" y1="181" x2="727" y2="223"/><line x1="675" y1="253" x2="657" y2="253"/><line x1="550" y1="253" x2="517" y2="253"/><line x1="410" y1="253" x2="377" y2="253"/>
+</g>
+<path d="M300,281 L300,320 L602,320 L602,183" stroke="#6a1b9a" stroke-width="2" fill="none" stroke-dasharray="6,4" marker-end="url(#a)"/>
+<text x="450" y="340" text-anchor="middle" font-size="14" fill="#6a1b9a">未使用的水回流至儲槽，連續循環避免停滯</text>
+<g font-size="14" fill="#37474f">
+<text x="20" y="385">前處理：去除懸浮物、餘氯與硬度，保護後段膜材</text>
+<text x="20" y="408">一次純水：去除絕大部分離子、有機物與矽</text>
+<text x="20" y="431">拋光迴路：把 TOC、溶氧、離子與微粒壓到 ppb～ppt 等級</text>
+</g>
+</svg>
