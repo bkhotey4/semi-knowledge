@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="sans-serif">
+<rect width="800" height="450" fill="#ffffff"/>
+<defs><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#37474f"/></marker></defs>
+<text x="400" y="32" text-anchor="middle" font-size="18" fill="#37474f" font-weight="bold">含氟廢水的兩段式處理</text>
+<rect x="30" y="70" width="350" height="34" rx="5" fill="#e3f2fd" stroke="#1565c0"/>
+<text x="205" y="93" text-anchor="middle" font-size="15" fill="#1565c0" font-weight="bold">第一段：鈣鹽沉降</text>
+<rect x="420" y="70" width="350" height="34" rx="5" fill="#fff3e0" stroke="#e65100"/>
+<text x="595" y="93" text-anchor="middle" font-size="15" fill="#e65100" font-weight="bold">第二段：混凝吸附</text>
+<g font-size="14" fill="#37474f" text-anchor="middle">
+<rect x="30" y="140" width="100" height="70" rx="5" fill="#ffffff" stroke="#37474f"/><text x="80" y="170">含氟廢水</text><text x="80" y="192">F⁻、酸</text>
+<rect x="155" y="140" width="100" height="70" rx="5" fill="#ffffff" stroke="#1565c0"/><text x="205" y="170">反應槽</text><text x="205" y="192">加鈣鹽</text>
+<rect x="280" y="140" width="100" height="70" rx="5" fill="#ffffff" stroke="#1565c0"/><text x="330" y="170">沉澱池</text><text x="330" y="192">加凝集劑</text>
+<rect x="420" y="140" width="100" height="70" rx="5" fill="#ffffff" stroke="#e65100"/><text x="470" y="170">混凝槽</text><text x="470" y="192">加鋁鹽 PAC</text>
+<rect x="545" y="140" width="100" height="70" rx="5" fill="#ffffff" stroke="#e65100"/><text x="595" y="170">沉澱池</text><text x="595" y="192">分離膠羽</text>
+<rect x="670" y="140" width="100" height="70" rx="5" fill="#e8f5e9" stroke="#2e7d32"/><text x="720" y="170">處理水</text><text x="720" y="192">放流或回用</text>
+<rect x="280" y="290" width="240" height="60" rx="5" fill="#eceff1" stroke="#37474f"/><text x="400" y="315">污泥濃縮 → 壓濾脫水</text><text x="400" y="337">（含氟化鈣的污泥餅）</text>
+</g>
+<g stroke="#37474f" stroke-width="1.8" fill="none" marker-end="url(#b)">
+<line x1="130" y1="175" x2="153" y2="175"/><line x1="255" y1="175" x2="278" y2="175"/><line x1="380" y1="175" x2="418" y2="175"/><line x1="520" y1="175" x2="543" y2="175"/><line x1="645" y1="175" x2="668" y2="175"/>
+<path d="M330,210 L330,288"/><path d="M595,210 L595,250 L470,250 L470,288"/>
+</g>
+<text x="205" y="245" text-anchor="middle" font-size="16" fill="#1565c0">Ca²⁺ + 2F⁻ → CaF₂↓</text>
+<text x="400" y="395" text-anchor="middle" font-size="14" fill="#37474f">第一段去除大部分氟；第二段以氫氧化鋁膠羽吸附殘餘氟與細小顆粒</text>
+<text x="400" y="420" text-anchor="middle" font-size="14" fill="#37474f">提高鈣離子濃度可降低殘留氟：[F⁻] = √(Ksp / [Ca²⁺])</text>
+</svg>

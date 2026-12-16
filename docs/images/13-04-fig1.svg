@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="sans-serif">
+<rect width="800" height="450" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#37474f"/></marker></defs>
+<text x="400" y="32" text-anchor="middle" font-size="18" fill="#37474f" font-weight="bold">晶圓廠廢水的源頭分流與處理去向</text>
+<rect x="20" y="185" width="120" height="70" rx="6" fill="#eceff1" stroke="#37474f"/>
+<text x="80" y="215" text-anchor="middle" font-size="15" fill="#37474f">製程機台</text>
+<text x="80" y="237" text-anchor="middle" font-size="14" fill="#37474f">分流閥切換</text>
+<g font-size="14" fill="#37474f">
+<rect x="200" y="55" width="150" height="40" rx="5" fill="#e3f2fd" stroke="#1565c0"/><text x="275" y="80" text-anchor="middle">含氟廢水</text>
+<rect x="200" y="110" width="150" height="40" rx="5" fill="#e3f2fd" stroke="#1565c0"/><text x="275" y="135" text-anchor="middle">研磨廢水</text>
+<rect x="200" y="165" width="150" height="40" rx="5" fill="#e3f2fd" stroke="#1565c0"/><text x="275" y="190" text-anchor="middle">含銅廢水</text>
+<rect x="200" y="220" width="150" height="40" rx="5" fill="#e3f2fd" stroke="#1565c0"/><text x="275" y="245" text-anchor="middle">含氨氮／有機廢水</text>
+<rect x="200" y="275" width="150" height="40" rx="5" fill="#e3f2fd" stroke="#1565c0"/><text x="275" y="300" text-anchor="middle">酸鹼廢水</text>
+<rect x="200" y="345" width="150" height="40" rx="5" fill="#e8f5e9" stroke="#2e7d32"/><text x="275" y="370" text-anchor="middle">低污染沖洗水</text>
+<rect x="400" y="55" width="190" height="40" rx="5" fill="#ffffff" stroke="#1565c0"/><text x="495" y="80" text-anchor="middle">鈣鹽沉降＋混凝</text>
+<rect x="400" y="110" width="190" height="40" rx="5" fill="#ffffff" stroke="#1565c0"/><text x="495" y="135" text-anchor="middle">混凝或 UF 膜分離</text>
+<rect x="400" y="165" width="190" height="40" rx="5" fill="#ffffff" stroke="#1565c0"/><text x="495" y="190" text-anchor="middle">破螯合、沉降或電解</text>
+<rect x="400" y="220" width="190" height="40" rx="5" fill="#ffffff" stroke="#1565c0"/><text x="495" y="245" text-anchor="middle">氣提或生物脫氮</text>
+<rect x="400" y="275" width="190" height="40" rx="5" fill="#ffffff" stroke="#1565c0"/><text x="495" y="300" text-anchor="middle">酸鹼中和</text>
+<rect x="400" y="345" width="190" height="40" rx="5" fill="#ffffff" stroke="#2e7d32"/><text x="495" y="370" text-anchor="middle">活性碳、離子交換、RO</text>
+<rect x="640" y="150" width="140" height="70" rx="6" fill="#fff3e0" stroke="#e65100"/><text x="710" y="180" text-anchor="middle">放流</text><text x="710" y="202" text-anchor="middle">（線上監測）</text>
+<rect x="640" y="330" width="140" height="70" rx="6" fill="#e8f5e9" stroke="#2e7d32"/><text x="710" y="360" text-anchor="middle">回收再利用</text><text x="710" y="382" text-anchor="middle">（回超純水系統）</text>
+</g>
+<g stroke="#37474f" stroke-width="1.6" fill="none" marker-end="url(#a)">
+<path d="M140,220 L170,220 L170,75 L198,75"/><path d="M170,130 L198,130"/><path d="M170,185 L198,185"/><path d="M170,240 L198,240"/><path d="M170,220 L170,365 L198,365"/><path d="M170,295 L198,295"/>
+<line x1="350" y1="75" x2="398" y2="75"/><line x1="350" y1="130" x2="398" y2="130"/><line x1="350" y1="185" x2="398" y2="185"/><line x1="350" y1="240" x2="398" y2="240"/><line x1="350" y1="295" x2="398" y2="295"/><line x1="350" y1="365" x2="398" y2="365"/>
+<path d="M590,75 L615,75 L615,185 L638,185"/><path d="M590,130 L615,130"/><path d="M590,185 L615,185"/><path d="M590,240 L615,240 L615,185"/><path d="M590,295 L615,295 L615,240"/>
+<line x1="590" y1="365" x2="638" y2="365"/>
+</g>
+<path d="M590,135 C640,135 640,300 680,328" stroke="#2e7d32" stroke-width="1.6" fill="none" stroke-dasharray="5,4" marker-end="url(#a)"/>
+<text x="660" y="275" font-size="13" fill="#2e7d32">膜濾出水可回收</text>
+<text x="400" y="430" text-anchor="middle" font-size="14" fill="#37474f">分得越清楚，每套系統越能針對單一污染物處理，也能留下更多可回收的水</text>
+</svg>
