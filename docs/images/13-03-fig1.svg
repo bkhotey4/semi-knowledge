@@ -25,7 +25,7 @@
 <line x1="515" y1="153" x2="548" y2="153"/><line x1="655" y1="153" x2="673" y2="153"/>
 <line x1="727" y1="181" x2="727" y2="223"/><line x1="675" y1="253" x2="657" y2="253"/><line x1="550" y1="253" x2="517" y2="253"/><line x1="410" y1="253" x2="377" y2="253"/>
 </g>
-<path d="M300,281 L300,320 L602,320 L602,183" stroke="#6a1b9a" stroke-width="2" fill="none" stroke-dasharray="6,4" marker-end="url(#a)"/>
+<path d="M300,281 L300,320 L532,320 L532,172 L548,172" stroke="#6a1b9a" stroke-width="2" fill="none" stroke-dasharray="6,4" marker-end="url(#a)"/>
 <text x="450" y="340" text-anchor="middle" font-size="14" fill="#6a1b9a">未使用的水回流至儲槽，連續循環避免停滯</text>
 <g font-size="14" fill="#37474f">
 <text x="20" y="385">前處理：去除懸浮物、餘氯與硬度，保護後段膜材</text>
