@@ -1,0 +1,77 @@
+<svg viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="450" fill="#ffffff"/>
+  
+  <!-- 定義箭頭 -->
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="0" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#000000"/>
+    </marker>
+  </defs>
+
+  <!-- 區域填色 -->
+  <path d="M 100 350 L 700 350 L 700 50 L 500 50 L 500 110 L 440 110 L 440 160 L 360 160 L 360 200 L 240 200 L 240 50 L 100 50 Z" fill="#f2f2f2"/>
+  
+  <!-- 網格線 -->
+  <g stroke="#e0e0e0" stroke-width="1">
+    <line x1="100" y1="290" x2="700" y2="290"/>
+    <line x1="100" y1="230" x2="700" y2="230"/>
+    <line x1="100" y1="170" x2="700" y2="170"/>
+    <line x1="100" y1="110" x2="700" y2="110"/>
+    <line x1="100" y1="50" x2="700" y2="50"/>
+    <line x1="300" y1="50" x2="300" y2="350"/>
+    <line x1="500" y1="50" x2="500" y2="350"/>
+    <line x1="700" y1="50" x2="700" y2="350"/>
+  </g>
+
+  <!-- 座標軸 -->
+  <line x1="100" y1="350" x2="750" y2="350" stroke="#000000" stroke-width="2" marker-end="url(#arrowhead)"/>
+  <line x1="100" y1="350" x2="100" y2="20" stroke="#000000" stroke-width="2" marker-end="url(#arrowhead)"/>
+
+  <!-- SEMI F47 耐受曲線 -->
+  <path d="M 100 50 L 240 50 L 240 200 L 360 200 L 360 160 L 440 160 L 440 110 L 500 110 L 500 50 L 700 50" fill="none" stroke="#0000ff" stroke-width="3"/>
+
+  <!-- 數據點標註 -->
+  <circle cx="240" cy="200" r="4" fill="#0000ff"/>
+  <circle cx="360" cy="200" r="4" fill="#0000ff"/>
+  <circle cx="360" cy="160" r="4" fill="#0000ff"/>
+  <circle cx="440" cy="160" r="4" fill="#0000ff"/>
+  <circle cx="440" cy="110" r="4" fill="#0000ff"/>
+  <circle cx="500" cy="110" r="4" fill="#0000ff"/>
+
+  <!-- 文字標籤 -->
+  <g font-family="sans-serif" font-size="16" fill="#000000">
+    <text x="400" y="30" text-anchor="middle" font-weight="bold">SEMI F47 電壓驟降耐受曲線圖</text>
+    <text x="750" y="385" text-anchor="end">持續時間 (秒, 對數座標)</text>
+    <text x="90" y="30" text-anchor="end" transform="rotate(-90 90,30)">剩餘電壓百分比 (%)</text>
+    
+    <!-- Y軸刻度 -->
+    <text x="90" y="355" text-anchor="end">0%</text>
+    <text x="90" y="205" text-anchor="end">50%</text>
+    <text x="90" y="165" text-anchor="end">70%</text>
+    <text x="90" y="115" text-anchor="end">80%</text>
+    <text x="90" y="55" text-anchor="end">100%</text>
+
+    <!-- X軸刻度 -->
+    <text x="100" y="375" text-anchor="middle">0.01</text>
+    <text x="240" y="375" text-anchor="middle">0.05</text>
+    <text x="300" y="375" text-anchor="middle">0.1</text>
+    <text x="360" y="375" text-anchor="middle">0.2</text>
+    <text x="440" y="375" text-anchor="middle">0.5</text>
+    <text x="500" y="375" text-anchor="middle">1.0</text>
+    <text x="700" y="375" text-anchor="middle">10</text>
+
+    <!-- 區域標註 -->
+    <text x="550" y="150" fill="#008000" font-weight="bold">設備耐受區</text>
+    <text x="550" y="175" font-size="14" fill="#008000">(Immunity Region)</text>
+    <text x="200" y="300" fill="#cc0000" font-weight="bold">允許停機區</text>
+    <text x="200" y="325" font-size="14" fill="#cc0000">(Allowed to Fail)</text>
+  </g>
+
+  <!-- 關鍵點輔助說明 -->
+  <g font-family="sans-serif" font-size="12" fill="#555555">
+    <text x="245" y="215">50%, 0.05s</text>
+    <text x="365" y="215">50%, 0.2s</text>
+    <text x="445" y="175">70%, 0.5s</text>
+    <text x="505" y="125">80%, 1.0s</text>
+  </g>
+</svg>
