@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="sans-serif">
+<rect width="800" height="450" fill="#ffffff"/>
+<defs><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#37474f"/></marker></defs>
+<text x="400" y="30" text-anchor="middle" font-size="18" fill="#37474f" font-weight="bold">VOC 處理：沸石轉輪濃縮＋焚化</text>
+<circle cx="330" cy="215" r="110" fill="#e3f2fd" stroke="#1565c0" stroke-width="2"/>
+<path d="M330,215 L330,105 A110,110 0 0 1 425,270 Z" fill="#fff3e0" stroke="#e65100"/>
+<path d="M330,215 L425,270 A110,110 0 0 1 330,325 Z" fill="#e8f5e9" stroke="#2e7d32"/>
+<text x="265" y="220" text-anchor="middle" font-size="15" fill="#1565c0" font-weight="bold">吸附區</text>
+<text x="378" y="200" text-anchor="middle" font-size="14" fill="#e65100" font-weight="bold">脫附區</text>
+<text x="360" y="292" text-anchor="middle" font-size="14" fill="#2e7d32" font-weight="bold">冷卻區</text>
+<path d="M440,140 A130,130 0 0 1 455,190" stroke="#37474f" stroke-width="2" fill="none" marker-end="url(#b)"/>
+<text x="470" y="150" font-size="13" fill="#37474f">緩慢旋轉</text>
+<g font-size="14" fill="#37474f" text-anchor="middle">
+<rect x="20" y="185" width="140" height="60" rx="5" fill="#ffffff" stroke="#1565c0"/><text x="90" y="210">有機排氣</text><text x="90" y="231">大風量・低濃度</text>
+<rect x="20" y="365" width="190" height="45" rx="5" fill="#ffffff" stroke="#2e7d32"/><text x="115" y="393">乾淨空氣 → 煙囪</text>
+<rect x="560" y="120" width="210" height="60" rx="5" fill="#fff3e0" stroke="#e65100"/><text x="665" y="146">濃縮氣流</text><text x="665" y="167">小風量・高濃度</text>
+<rect x="560" y="225" width="210" height="60" rx="5" fill="#ffffff" stroke="#e65100"/><text x="665" y="251">焚化爐（RTO）</text><text x="665" y="272">VOC → CO₂ + H₂O</text>
+<rect x="560" y="330" width="210" height="45" rx="5" fill="#ffffff" stroke="#37474f"/><text x="665" y="358">熱交換器</text>
+</g>
+<g stroke="#37474f" stroke-width="2" fill="none" marker-end="url(#b)">
+<line x1="160" y1="215" x2="218" y2="215"/>
+<path d="M260,300 L210,350 L150,363"/>
+<path d="M400,160 L470,150 L558,150"/>
+<line x1="665" y1="180" x2="665" y2="223"/>
+<line x1="665" y1="285" x2="665" y2="328"/>
+<path d="M560,352 L470,352 L410,300"/>
+</g>
+<text x="470" y="395" font-size="13" fill="#37474f">回收熱能，提供脫附熱空氣</text>
+<text x="400" y="438" text-anchor="middle" font-size="14" fill="#37474f">轉輪只負責濃縮；真正把 VOC 分解的是後段焚化爐</text>
+</svg>
