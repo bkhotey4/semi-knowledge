@@ -1473,10 +1473,12 @@
   "https://news.google.com/rss/articles/CBMiTkFVX3lxTE15TzZBVUltQzhDazBIYTliRVNweGZicVFnc0pVSDV3ZVhQNTZfbUV4ZlcyeFJKZkpEd20ySkF2QzhTNmRUVmwzd2VyLXBEZw?oc=5",
   "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA5SFAwOHZ3UDZBR1U3TFJJUjNOMDgzUUZVelYxVVlfdE1HVUlsOW9hZ2xlckhmZXRlQ2U4clJmNWJjMFpnUFNqeGR5SEQ0UQ?oc=5",
   "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1iNHUwOWpWMzdRV0t0b3hab1FmWVBKQy1nUjhwQVBsUy1TT0NOYjlzSGx0bUR0cFBzTzJkNjBTS21qUTNkUVFnbzl5enZpR2tn0gFWQVVfeXFMT0l4cXhla3FRNXlnbkVCWERtRG81UEh5VDFSaHJXLXJuWVpIUXI3NlhRUFpNdzBEVjZtUFJLb0NaUDVsa3hacnUzUVFpU3dXbFBYY2Z1UWc?oc=5",
-  "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPMEVFZW5IZ2dwMXhvYjNUY29xRkNiUGtpc0xlOUdZWXRMVWVjUXpIdFN5TWxwb2s2a2FtYWxLdVJaTWs1STZlTXkzbEZzOE9xcjQtdndYZ0ppajJudWpUeXRoUHQtVUd3WHpnOFNXbnhja2xpSG4yaEZaRFNTbm9ydWluQmdMdXhRMWlya2h4cjhxeC1ZdFYyeDZMZ3hIM1d5NjNZcjlSMklzaXRHbzJqRTNQLVZRcFZhQzRPb1l4bXpza2ZDUUlQOXpRM2dadF96d3hvQld2RHRLSnhkRU45UjBWWU9mUEhEQXc?oc=5"
+  "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPMEVFZW5IZ2dwMXhvYjNUY29xRkNiUGtpc0xlOUdZWXRMVWVjUXpIdFN5TWxwb2s2a2FtYWxLdVJaTWs1STZlTXkzbEZzOE9xcjQtdndYZ0ppajJudWpUeXRoUHQtVUd3WHpnOFNXbnhja2xpSG4yaEZaRFNTbm9ydWluQmdMdXhRMWlya2h4cjhxeC1ZdFYyeDZMZ3hIM1d5NjNZcjlSMklzaXRHbzJqRTNQLVZRcFZhQzRPb1l4bXpza2ZDUUlQOXpRM2dadF96d3hvQld2RHRLSnhkRU45UjBWWU9mUEhEQXc?oc=5",
+  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVUFwVl84U2NzV253Y1ExMi00bmZ4LVFHdWhRd01zVEIxWVB2cU1lS3dDTU5yYWFOeXR0RVZOWXR4N1dPTENLdEFVYVZFVGo4M1F5N0lOUUlEUjFEandmVmRWRzJDc0t4Q1FFSzRHZkFPMGZNcDg0NHdlZnpfaGlFN00wb3FIYjhmeTdnLTk3UXgyMjVGUUtDbW95RHBMWWxZNXdQXzdVSnU2TWpvQm5xZ0lOMFhnTk9k?oc=5"
  ],
  "pending_updates": {
   "10-06": [
+   "- **2026-12-22**　人工智慧網路升級帶動網通特殊應用晶片採用小晶片架構，透過高速互連與先進封裝技術整合多個裸晶。這與本章節探討的小晶片設計、Die-to-Die 介面與 3D 整合概念高度相關。（來源：[AI 網路升級推動網通 ASIC Chiplet 化，高速互連、先進封裝需求升溫 - TechNews 科技新報](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVUFwVl84U2NzV253Y1ExMi00bmZ4LVFHdWhRd01zVEIxWVB2cU1lS3dDTU5yYWFOeXR0RVZOWXR4N1dPTENLdEFVYVZFVGo4M1F5N0lOUUlEUjFEandmVmRWRzJDc0t4Q1FFSzRHZkFPMGZNcDg0NHdlZnpfaGlFN00wb3FIYjhmeTdnLTk3UXgyMjVGUUtDbW95RHBMWWxZNXdQXzdVSnU2TWpvQm5xZ0lOMFhnTk9k?oc=5)）",
    "- **2026-10-24**　輝達與英飛凌採用氮化鎵（GaN）與3D IC設計推進800V供電系統以解決AI晶片功耗與散熱瓶頸。這呼應了小晶片與3D IC設計章節中對於高功率密度與系統級封裝的架構整合原理。（來源：[AI晶片功耗與散熱成瓶頸！NVIDIA與西門子EDA、英飛凌從3D IC設計推進800V供電 | 魏鑫陽 | 財經 - 風傳媒](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBsVTdRTFM1d1lHU3VhcFB4a0U1VVBWMzVWOUFFbkRfR2hNUmxjcllJbEhmeDktNURiNFRKWVdLb3IxU29uTEVWSVVPaU1DZw?oc=5)）"
   ],
   "14-01": [
@@ -1551,9 +1553,15 @@
   "13-04": "2026-12-16",
   "13-05": "2026-12-21",
   "13-06": "2026-12-22",
-  "13-07": "2026-12-22"
+  "13-07": "2026-12-22",
+  "13-08": "2026-12-22"
  },
  "recent_updates": [
+  {
+   "date": "2026-12-22",
+   "chapter": "10-06",
+   "summary": "人工智慧網路升級帶動網通特殊應用晶片採用小晶片架構，透過高速互連與先進封裝技術整合多個裸晶。這與本章節探討的小晶片設計、Die-to-Die 介面與 3D 整合概念高度相關。"
+  },
   {
    "date": "2026-12-22",
    "chapter": "02-04",
@@ -1698,14 +1706,13 @@
    "date": "2026-12-03",
    "chapter": "02-04",
    "summary": "800V 高壓直流電力架構崛起，推動碳化矽（SiC）與氮化鎵（GaN）元件的應用。此趨勢與寬能隙半導體的物理特性相關，適用於高電壓與高效率的功率轉換系統。"
-  },
-  {
-   "date": "2026-12-03",
-   "chapter": "08-05",
-   "summary": "台積電推動矽光子量產與共同封裝光學（CPO）引爆商機。此發展對應先進封裝與光通訊整合技術，利用光學訊號取代傳統銅導線以突破高速傳輸的頻寬限制。"
   }
  ],
  "topic_suggestions": [
+  {
+   "date": "2026-12-22",
+   "topic": "網通 ASIC"
+  },
   {
    "date": "2026-12-21",
    "topic": "QKD 量子金鑰"
@@ -1751,7 +1758,5 @@
    "topic": "後量子資安防護"
   }
  ],
- "enrich_attempts": {
-  "13-07": 1
- }
+ "enrich_attempts": {}
 }
